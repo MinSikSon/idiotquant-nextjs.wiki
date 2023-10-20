@@ -1,5 +1,8 @@
-http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000
+http://www.plantuml.com/plantuml/uml/SoWkIImgAStDuTArKyZCIqcjKB1I22nDp2i9o2ykqT3aSaZDIm5A0m00
+
+[](//www.plantuml.com/plantuml/png/SoWkIImgAStDuTArKyZCIqcjKB1I22nDp2i9o2ykqT3aSaZDIm5A0m00)
 
 @startuml
-func1 -> func2
+-> index : QuantPost()
 @enduml
+
